@@ -1,0 +1,20 @@
+{
+  "name": "Dcristo Play",
+  "short_name": "Contenido Cristiana",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgotSj78c9RxV8hEXk6caSUXAUTsqqb9PtsgLJtAkZBaKFm5qCI7sTSf4-a_1mvqJlZOs-rEJIxRxb9PeE5pBKO3fnKrFLLbtf_ekNV2UbBXXVF0nlR0Ul6pCog_ioDiI_hyEjEbG4UcEbGHnEho3iqMq9ZHLPQpmjOph1gjamnH0sJ2Nava4HYjt51oUI/s192/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgotSj78c9RxV8hEXk6caSUXAUTsqqb9PtsgLJtAkZBaKFm5qCI7sTSf4-a_1mvqJlZOs-rEJIxRxb9PeE5pBKO3fnKrFLLbtf_ekNV2UbBXXVF0nlR0Ul6pCog_ioDiI_hyEjEbG4UcEbGHnEho3iqMq9ZHLPQpmjOph1gjamnH0sJ2Nava4HYjt51oUI/s512/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
